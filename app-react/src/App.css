@@ -1,0 +1,564 @@
+* {
+  div {
+    border: 1px solid black;
+  }
+}
+
+.main {
+  max-width: 900px;
+  height: 85vh;
+  display: flex;
+  margin: 60px;
+  background-color: rgb(255, 255, 255);
+}
+
+.first {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  border: none;
+}
+
+.A2 {
+  flex: 2;
+  display: flex;
+   border: none;
+}
+
+.b1 {
+  flex: 2;
+  align-content: center;
+   border: none;
+}
+
+.b2 {
+  flex: 1;
+  display: flex;
+   border: none;
+}
+
+.H1 {
+  flex: 1;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 3px;
+  margin-right: 3px;
+  background-color: rgb(4, 4, 66);
+  color: white;
+  border: none;
+}
+
+.H2 {
+  flex: 1;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 3px;
+  margin-right: 3px;
+  background-color: rgb(4, 4, 66);
+  color: white;
+  border: none;
+}
+
+.H3 {
+  flex: 1;
+  border: none;
+  background-color: white;
+}
+
+.H4 {
+  flex: 1;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 3px;
+  margin-right: 3px;
+  background-color: rgb(4, 4, 66);
+  color: white;
+  border: none;
+}
+
+.H5 {
+  flex: 1;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 3px;
+  margin-right: 3px;
+  background-color: rgb(4, 4, 66);
+  color: white;
+  border: none;
+}
+
+.b1 img {
+  width: 150px;
+  height: 80px;
+}
+
+.A3 {
+  flex: 2;
+  display: flex;
+   border: none;
+}
+
+.b3 {
+  flex: 2;
+  padding-left: 20px;
+   border: none;
+}
+
+.b4 {
+  flex: 1;
+  text-align: center;
+  align-content: center;
+   border: none;
+}
+
+.b4 button {
+  width: 50%;
+  height: 40%;
+  background-color: whitesmoke;
+  color: rgb(49, 95, 244);
+  border-radius: 10px;
+}
+
+.b4 img {
+  width: 23%;
+  height: 60%;
+}
+
+a {
+  font-weight: bold;
+}
+
+.A4 {
+  flex: 2;
+  display: flex;
+  margin: 8px;
+  border-radius: 8px;
+  background-color: rgb(234, 234, 234);
+}
+
+.b5 {
+  flex: 1;
+  text-align: center;
+  align-content: center;
+  border: none;
+}
+
+.b5 img {
+  width: 30%;
+  height: 23%;
+}
+
+.b6 {
+  flex: 6;
+  display: flex;
+  text-align: center;
+  border: none;
+}
+.i1{
+  flex: 1;
+  align-content: center;
+  border: none;
+}
+.i2{
+  flex: 1;
+  align-content: center;
+  border: none;
+}
+.i3{
+  flex: 1;
+  align-content: center;
+  border: none;
+}
+.i4{
+  flex: 1;
+  align-content: center;
+  border: none;
+}
+.i5{
+  flex: 3;
+  border: none;
+}
+.b7 {
+  flex: 1;
+  text-align: center;
+  align-content: center;
+  border: none;
+}
+
+.b7 img {
+  width: 30%;
+  height: 25%;
+}
+
+.A5 {
+  flex: 2;
+  display: flex;
+  border: none;
+}
+
+.b8 {
+  flex: 1;
+  padding-left: 20px;
+  border: none;
+}
+
+.b9 {
+  flex: 1;
+  margin: 5px;
+  border-radius: 10px;
+  display: flex;
+  text-align: center;
+}
+
+.g1 {
+  flex: 3;
+  align-content: center;
+  border: none;
+}
+
+.g2 {
+  flex: 1;
+  align-content: center;
+  border: none;
+}
+
+.g2 img {
+  width: 90%;
+  height: 70%;
+}
+
+.A6 {
+  flex: 2;
+  display: flex;
+  border: none;
+}
+
+.b10 {
+  flex: 1;
+  padding-left: 20px;
+  border: none;
+}
+
+.b11 {
+  flex: 1;
+  display: flex;
+  text-align: center;
+  border: none;
+}
+
+.h1 {
+  flex: 3;
+  align-content: center;
+  border: none;
+}
+
+.h1 button {
+  width: 90%;
+  height: 90%;
+  background-color: white;
+  border-radius: 15px;
+}
+
+.h2 {
+  flex: 1;
+  align-content: center;
+  border: none;
+}
+
+.h3 {
+  flex: 3;
+  align-content: center;
+  border: none;
+}
+
+.h3 button {
+  width: 90%;
+  height: 90%;
+  background-color: rgb(189, 209, 255);
+  color: rgb(49, 95, 244);
+  border-color: rgb(49, 95, 244);
+  border-radius: 15px;
+}
+
+.A7 {
+  flex: 2;
+  display: flex;
+  border: none;
+}
+
+.b12 {
+  flex: 1;
+  padding-left: 20px;
+  border: none;
+}
+
+.b13 {
+  flex: 1;
+  margin: 5px;
+  border-radius: 10px;
+  display: flex;
+}
+
+.f1 {
+  flex: 3;
+  align-content: center;
+  padding-left: 30px;
+  font-weight: bold;
+  border: none;
+}
+
+.f2 {
+  flex: 1;
+  align-content: center;
+  border: none;
+}
+
+.f2 img {
+  width: 90%;
+  height: 70%;
+}
+
+.A8 {
+  flex: 3;
+  border: none;
+}
+
+.A8 button {
+  width: 90%;
+  height: 45%;
+  margin: 30px;
+  color: white;
+  background-color: rgb(49, 95, 244);
+  border-radius: 13px;
+  border: none;
+}
+
+.second {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border: none;
+}
+
+.C1 {
+  flex: 1;
+  border: none;
+  background-color: rgb(247, 245, 245);
+  text-align: end;
+}
+
+.C1 img {
+  width: 25px;
+  height: 30px;
+  margin-top: 3px;
+  margin-right: 3px;
+}
+
+.C2 {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  border: none;
+  border-radius: 20px;
+  background-color: rgb(229, 243, 253);
+}
+
+.C3 {
+  flex: 2;
+  margin-bottom: 10px;
+  margin-left: 45px;
+  margin-right: 45px;
+  margin-top: -75px;
+  border-radius: 18px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  border: none;
+}
+
+.box11 {
+  flex: 2;
+  display: flex;
+  border: none;
+}
+
+.box11 img {
+  width: 30%;
+  height: 35%;
+  margin: 15px;
+}
+
+.b31 {
+  flex: 1;
+  border: none;
+}
+
+.b32 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border: none;
+}
+
+.bb1 {
+  flex: 1;
+  background-color: rgb(49, 95, 244);
+  border: none;
+}
+
+.bb2 {
+  flex: 12;
+  border: none;
+}
+
+.b33 {
+  flex: 1;
+  text-align: end;
+  border: none;
+}
+
+.box14 {
+  flex: 1;
+  border: none;
+}
+
+.box12 {
+  flex: 1;
+  padding-left: 20px;
+  border: none;
+}
+
+.box13 {
+  flex: 2;
+  display: flex;
+  border: none;
+}
+
+.b21 {
+  flex: 1;
+  text-align: center;
+  align-content: center;
+  border: none;
+}
+
+.b22 {
+  flex: 1;
+  border: none;
+}
+
+.b22 img {
+  width: 40%;
+  height: 30%;
+  margin: 30px;
+}
+
+.C4 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border: none;
+}
+
+.D1 {
+  flex: 1;
+  display: flex;
+  border: none;
+}
+
+.E1 {
+  flex: 1;
+  padding-left: 20px;
+  border: none;
+}
+
+.E2 {
+  flex: 1;
+  text-align: end;
+  padding-right: 20px;
+  border: none;
+}
+
+.E2 img {
+  width: 20%;
+  height: 65%;
+}
+
+.D2 {
+  flex: 1;
+  display: flex;
+  border: none;
+}
+
+.E3 {
+  flex: 1;
+  padding-left: 20px;
+  border: none;
+}
+
+.E4 {
+  flex: 1;
+  text-align: end;
+  padding-right: 20px;
+  border: none;
+}
+
+.D3 {
+  flex: 1;
+  display: flex;
+  border: none;
+}
+
+.E5 {
+  flex: 1;
+  padding-left: 20px;
+  border: none;
+}
+
+.E6 {
+  flex: 1;
+  text-align: end;
+  padding-right: 20px;
+  border: none;
+}
+
+.D4 {
+  flex: 1;
+  display: flex;
+  border: none;
+}
+
+.E7 {
+  flex: 1;
+  padding-left: 20px;
+  border: none;
+}
+
+.E8 {
+  flex: 1;
+  text-align: end;
+  padding-right: 20px;
+  border: none;
+}
+
+.C5 {
+  flex: 1;
+  border-radius: 20px;
+  background-color: rgb(231, 243, 251);
+  border: none;
+  display: flex;
+}
+
+.box1 {
+  flex: 2;
+  padding-left: 20px;
+  border: none;
+}
+
+.box2 {
+  flex: 1;
+  border: none;
+}
+
+.box2 img {
+  margin: 20px;
+}
